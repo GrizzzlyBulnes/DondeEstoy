@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:maps="http://schemas.microsoft.com/dotnet/2021/maui/maps"
+             x:Class="DondeEstoy.MainPage"
+             BackgroundColor="#F2F6FA">
+
+    <Grid RowDefinitions="Auto, *, Auto, Auto" Padding="15" RowSpacing="10">
+
+        <VerticalStackLayout Grid.Row="0" Spacing="3">
+
+            <Label Text="¿Donde estoy?" FontSize="26" FontAttributes="Bold" TextColor="#183B4E"/>
+
+            <Label Text="Consulta tu ubicación actual mediante GPS." FontSize="14" TextColor="#64748B"/>
+
+        </VerticalStackLayout>
+
+
+        <maps:Map x:Name="mapa" Grid.Row="1" IsShowingUser="True"/>
+
+        <Button Grid.Row="2" Text="Ver mi ubicación" Clicked="Button_Clicked" BackgroundColor="#168E91"
+                TextColor="White" FontAttributes="Bold" CornerRadius="12" HeightRequest="50"/>
+
+        <Label Grid.Row="3" x:Name="lblEstado" Text="Toca el botón." HorizontalOptions="Center"
+               HorizontalTextAlignment="Center" TextColor="#183B4E" FontSize="15"/>
+
+    </Grid>
+
+</ContentPage>
